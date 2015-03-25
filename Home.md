@@ -12,7 +12,7 @@ The reason I created collection are:
 4. Allow full proxying of objects which are added to this types
 5. Build view helpers to allow beautiful one-line syntax
 
-The main API-inspiration comes from python and the Qt-Framework. In python you can write many operations in one line where you have to write many lines of php code to get the same (and often not as explicit/exact) result.
+The main API-inspiration comes from python and the Qt-Framework. In python you can write many operations in one line where you have to write many lines of php code to get the same (and often not as explicit/exact) result. Collection will always throw an exception if a key or index does not exist.
 
 ## Basic Types/Primitives
 The most basic types in collection are: OrderedList and Dictionary. If list was not a reserved word in PHP I had name it List...
