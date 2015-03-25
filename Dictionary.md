@@ -9,7 +9,7 @@ use Collection\Dictionary;
 $dict = new Dictionary;
 $dict->set('sally'=>32);
 // Result: Dictionary['sally'=>32]
-$dict->set('harry'=>25)->set('joe'=>33);
+$dict->set('harry',25)->set('joe',33);
 // Result: Dictionary['sally'=>32,'harry'=>25,'joe'=>33]
 ```
 
